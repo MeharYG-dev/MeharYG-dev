@@ -1,16 +1,35 @@
-## Hi there 👋
+# Hi there 👋, I'm Meharunnisa
 
-<!--
-**MeharYG-dev/MeharYG-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 👩‍💻 About Me
 
-Here are some ideas to get you started:
+I'm a Front-End Developer passionate about creating responsive, modern, and user-friendly web applications.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🌱 Currently improving my React skills and building real-world projects.
+
+## 🚀 Skills
+
+- HTML5
+- CSS3
+- JavaScript (ES6+)
+- React.js
+- Git & GitHub
+- Responsive Web Design
+
+## 📂 Projects
+
+- React Product Card
+- Portfolio Website
+- Weather App
+- To-Do App
+
+## 🎯 Goals
+
+- Build scalable React applications
+- Learn advanced React concepts
+- Contribute to open-source projects
+
+## 📫 Connect with Me
+
+LinkedIn: www.linkedin.com/in/meharunnisa-yakulur-gooty-7125a0302
+
+Gmail: Mshayg786@gmail.com
